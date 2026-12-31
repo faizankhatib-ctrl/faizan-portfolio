@@ -3,7 +3,7 @@ import { profile } from "../data/content";
 import SectionHeading from "./SectionHeading";
 import Reveal from "./Reveal";
 import MagneticButton from "./MagneticButton";
-import { MapPinIcon, FileTextIcon, DownloadIcon } from "./icons";
+import { MapPinIcon, FileTextIcon, DownloadIcon, LinkedInIcon, GithubIcon } from "./icons";
 
 function CopyIcon() {
   return (
@@ -38,20 +38,20 @@ export default function Contact() {
   return (
     <section id="contact" className="px-6 py-16 md:px-16 md:py-20">
       <SectionHeading
-        num="06"
+        num="07"
         title="Contact"
         note={
           <span className="inline-flex items-center gap-1.5">
             <MapPinIcon />
-            Currently in Lahore, PK
+            {profile.location}
           </span>
         }
       />
 
       <Reveal>
         <h3 className="max-w-xl font-display text-2xl font-semibold leading-snug tracking-tight text-ink md:text-3xl">
-          Building something with LLMs, or just need a full-stack engineer who
-          understands the model layer?
+          Looking for a full-stack Python or React developer ready to build and
+          ship real-world products?
         </h3>
       </Reveal>
 
@@ -72,6 +72,32 @@ export default function Contact() {
             {copied ? <CheckIcon /> : <CopyIcon />}
             {copied ? "Copied" : "Copy"}
           </button>
+
+          <MagneticButton
+            href={profile.phoneHref}
+            className="rounded-md border border-line px-4 py-2.5 font-mono text-sm text-ink-soft transition-colors hover:border-ink hover:text-ink"
+          >
+            {profile.phone}
+          </MagneticButton>
+        </div>
+
+        <div className="mt-4 flex flex-wrap items-center gap-4 font-mono text-xs uppercase tracking-wider text-ink-muted">
+          <a
+            href={profile.linkedin}
+            target="_blank"
+            rel="noreferrer"
+            className="inline-flex items-center gap-1.5 transition-colors hover:text-accent"
+          >
+            <LinkedInIcon size={14} /> LinkedIn ↗
+          </a>
+          <a
+            href={profile.github}
+            target="_blank"
+            rel="noreferrer"
+            className="inline-flex items-center gap-1.5 transition-colors hover:text-accent"
+          >
+            <GithubIcon size={14} /> GitHub ↗
+          </a>
         </div>
       </Reveal>
 

@@ -1,17 +1,29 @@
 export const profile = {
-  name: "Alina Irfan",
-  title: "AI Software Engineer & Full-Stack Developer",
-  location: "Lahore, Pakistan",
+  monogram: "FK",
+  name: "Faizan Khatib",
+  title: "Full-Stack Python & Web Developer",
+  location: "Dondaicha, Maharashtra, India",
+  shortLocation: "Maharashtra, IN",
   pitch:
-    "I build AI systems that ship: fine-tuned LLMs and RAG pipelines wired into FastAPI backends and React frontends people can actually use.",
-  email: "alinairfan962@gmail.com",
-  linkedin: "https://linkedin.com/in/alinairfan1",
-  github: "https://github.com/alinairfan1",
+    "Aspiring Full Stack Python Developer and Computer Technology student building end-to-end web applications with React, Next.js, Flask, and the MERN stack—backed by three internships and peer-reviewed research.",
+  aboutLead:
+    "I'm a Computer Technology student and aspiring Full Stack Python Developer with hands-on experience across three internships, building full-stack web apps in Python, JavaScript, and TypeScript—alongside published research on technology and mental health.",
+  email: "khatibfaizan141@gmail.com",
+  phone: "+91 79725 33832",
+  phoneHref: "tel:+917972533832",
+  linkedin: "https://linkedin.com/in/faizankhatib",
+  github: "https://github.com/faizankhatib-ctrl",
   resumes: [
-    { label: "AI Engineer résumé", href: "https://alinairfan.vercel.app/Alina-Irfan-Resume-AI-Engineer.pdf" },
-    { label: "Full-Stack résumé", href: "https://alinairfan.vercel.app/Alina-Irfan-Resume-FullStack.pdf" },
+    { label: "Full-Stack & Python Résumé", href: "/Faizan-Khatib-Resume.pdf" },
   ],
 };
+
+export const heroStats = [
+  { value: 3, decimals: 0, suffix: "", label: "Tech internships" },
+  { value: 56, decimals: 0, suffix: "", label: "Automated tests" },
+  { value: 1, decimals: 0, suffix: "", label: "JATIR publication" },
+  { value: 6, decimals: 0, suffix: "", label: "Skill domains" },
+];
 
 export const navSections = [
   { id: "hero", label: "Home", num: "00" },
@@ -20,203 +32,225 @@ export const navSections = [
   { id: "about", label: "About", num: "03" },
   { id: "skills", label: "Skills", num: "04" },
   { id: "education", label: "Education", num: "05" },
-  { id: "contact", label: "Contact", num: "06" },
+  { id: "credentials", label: "Research & Certs", num: "06" },
+  { id: "contact", label: "Contact", num: "07" },
 ];
 
 export const focusAreas = [
   {
-    tag: "AI & LLM",
-    title: "AI & LLM engineering",
-    detail: "Fine-tuning, retrieval, and prompting: turning a base model into a product feature.",
-    stack: ["QLoRA / LoRA", "RAG", "LangChain", "Hugging Face", "Prompt engineering", "NLP"],
-  },
-  {
-    tag: "ML",
-    title: "Machine learning",
-    detail: "Classical ML where it's the right tool: classification, clustering, and explainability.",
-    stack: ["Scikit-Learn", "PyTorch", "Clustering (K-Means)", "Feature engineering", "SHAP", "Pandas / NumPy"],
+    tag: "Frontend",
+    title: "Frontend & UI",
+    detail:
+      "Crafting responsive interfaces, interactive dashboards, and progressive web apps with modern React, Next.js, and TypeScript.",
+    stack: ["React.js", "Next.js", "TypeScript", "Tailwind CSS", "HTML5 / CSS3", "Responsive Design", "PWA"],
   },
   {
     tag: "Backend",
-    title: "Backend & MLOps",
-    detail: "Services that keep models and pipelines running in production, not just in a notebook.",
-    stack: ["FastAPI", "Flask", "Celery / Redis", "Docker", "CI/CD", "RunPod", "Render", "Vercel"],
+    title: "Backend & APIs",
+    detail:
+      "Building REST APIs, real-time notifications, role-based access control, and secure OAuth/JWT authentication flows.",
+    stack: ["Python", "Flask", "Node.js", "Express.js", "REST APIs", "Socket.io", "JWT", "Google OAuth 2.0"],
   },
   {
-    tag: "Frontend",
-    title: "Frontend & product",
-    detail: "The interface layer: dashboards, editors, and chat UIs wired to the backend above.",
-    stack: ["React.js", "Tailwind CSS", "Vite", "Node.js / Express"],
+    tag: "Data & AI",
+    title: "Databases & AI Integration",
+    detail:
+      "Modeling relational and real-time NoSQL databases while integrating Gemini AI assistants and foundational data science workflows.",
+    stack: ["MongoDB", "PostgreSQL", "Supabase", "Firebase / Firestore", "Gemini API", "AI-Assisted Dev"],
+  },
+  {
+    tag: "Quality",
+    title: "Testing & Deployment",
+    detail:
+      "Ensuring reliability through Playwright E2E and automated backend test suites, shipped to Vercel, Render, and Netlify.",
+    stack: ["Playwright", "Automated Testing", "Postman", "Git / GitHub", "Vercel", "Render", "Netlify"],
   },
 ];
 
 export const projects = [
   {
     tag: "PROJ-01",
-    year: "FYP 2026",
-    title: "Shopispy",
-    subtitle: "AI-powered Shopify competitor intelligence platform",
+    year: "MERN · AI",
+    title: "TaskFlow",
+    subtitle: "Smart Task Management System",
+    coverVariant: "kanban",
+    liveUrl: "https://smart-task-management-system-omega.vercel.app/",
     problem:
-      "Shopify merchants have no visibility into what competitor stores are doing until it's already cost them sales.",
+      "Project teams need a single workspace to organize tasks, track time, monitor analytics, and spot schedule risks before deadlines slip.",
     approach: [
-      "Fine-tuned Llama 3.1 8B with QLoRA on a custom dataset and deployed it on RunPod behind a FastAPI + PostgreSQL backend, powering store-specific recommendations in a React dashboard.",
-      "Trained Scikit-Learn classifiers for trend-surge detection and competitor “DNA” classification, wrapped in Celery/Redis pipelines that monitor stores and alert merchants on catalog changes.",
+      "Built a MERN project management app with Kanban boards, time tracking, analytics, and CSV/PDF export.",
+      "Added a Gemini-powered AI assistant that turns plain English into structured tasks and flags project risks.",
+      "Implemented JWT authentication, role-based access, and Socket.io notifications; verified with Playwright E2E tests.",
     ],
-    result: "Turns raw competitor activity into ranked, explainable alerts in near real time.",
-    stack: ["Python", "FastAPI", "Scikit-Learn", "QLoRA", "Hugging Face", "PostgreSQL", "Supabase", "Celery/Redis", "React"],
+    result:
+      "Shipped a live full-stack task platform combining real-time Socket.io collaboration, AI task generation, and Playwright E2E coverage.",
+    stack: [
+      "MongoDB",
+      "Express.js",
+      "React.js",
+      "Node.js",
+      "Socket.io",
+      "Gemini API",
+      "JWT",
+      "Playwright",
+    ],
   },
   {
     tag: "PROJ-02",
-    year: "2026",
-    title: "Redlinr",
-    subtitle: "AI-powered document review platform",
+    year: "Next.js · Flask",
+    title: "Hairdrama Tech",
+    subtitle: "Task Management Web Application",
+    coverVariant: "workflow",
     problem:
-      "Reviewing a resume, SRS, or business proposal against the right checklist by hand is slow and inconsistent.",
+      "Coordinating team task assignment, filtering, and role-based permissions requires a typed frontend backed by a tested relational API and reliable notifications.",
     approach: [
-      "Built a document review platform that classifies each upload and checks it against a type-specific checklist, retrieving from the document itself via LangChain + ChromaDB.",
-      "Layered on follow-up chat, redline diffs, and server-side .docx export, with generation routed to either Mistral or Claude.",
+      "Built a full-stack task manager with a Next.js (TypeScript) frontend and Python Flask REST API on Supabase PostgreSQL, with Google OAuth 2.0 and JWT authentication.",
+      "Implemented task CRUD, filtering, assignment, role-based access, and dashboard stats; wrote 56 automated tests.",
+      "Added Gmail SMTP email notifications via a background thread; deployed the frontend on Vercel.",
     ],
-    result: "One pipeline that reviews, explains, and rewrites a document, not just scores it.",
-    stack: ["React (Vite)", "Tailwind CSS", "FastAPI", "LangChain", "ChromaDB", "Mistral / Claude", "python-docx"],
-    images: [
-      { src: "/redlinr/01-landing.jpg", alt: "Redlinr marketing landing page" },
-      { src: "/redlinr/02-upload.jpg", alt: "Redlinr document upload screen" },
-      { src: "/redlinr/03-uploaded.jpg", alt: "Redlinr file uploaded and classified" },
-      { src: "/redlinr/04-review.jpg", alt: "Redlinr review findings checklist" },
-      { src: "/redlinr/05-chat.jpg", alt: "Redlinr follow-up chat about the document" },
-      { src: "/redlinr/06-proof.jpg", alt: "Redlinr final redlined document ready for download" },
+    result:
+      "Delivered a production-deployed task manager backed by 56 automated tests, Supabase PostgreSQL persistence, and background email alerts.",
+    stack: [
+      "Next.js",
+      "TypeScript",
+      "Python",
+      "Flask",
+      "Supabase",
+      "PostgreSQL",
+      "Google OAuth 2.0",
+      "JWT",
+      "Gmail SMTP",
+      "Vercel",
     ],
-  },
-  {
-    tag: "PROJ-03",
-    year: "2026",
-    title: "directLLM",
-    subtitle: "Cost-aware LLM routing gateway",
-    problem:
-      "Teams shipping LLM features default to routing every request to their best, most expensive model, even though most real-world queries are simple enough for a much cheaper one to answer just as well.",
-    approach: [
-      "Built an OpenAI-compatible routing gateway on FastAPI that scores query difficulty via a heuristic classifier, a scikit-learn model trained on real per-query outcomes, or live LLM scoring, then routes to a cheap or expensive tier and escalates automatically when a cheap response hedges or looks incomplete.",
-      "Logged every routing decision (model, reason, cost, latency) to PostgreSQL and validated the approach with a router-benchmark CLI across 30- and 270-query sets sourced from GSM8K, HumanEval, MBPP, RouterBench, and RouteLLM, visualized in a React + Recharts dashboard.",
-    ],
-    result: "Trained classifier hit 93.3% routing accuracy with 58.7% cost savings on a 270-query Groq benchmark, out-recalling the heuristic 80% to 25% on real cheap-tier errors.",
-    stack: ["Python", "FastAPI", "scikit-learn", "PostgreSQL", "SQLAlchemy", "OpenAI/Anthropic/Groq/Mistral SDKs", "React", "Recharts", "Docker"],
-  },
-  {
-    tag: "PROJ-04",
-    year: "2025",
-    title: "Parallax",
-    subtitle: "AI image editor & background remover",
-    problem:
-      "Fast, layered image editing usually means paying for, and waiting on, a hosted API.",
-    approach: [
-      "Integrated rembg / U2-Net background removal through a Flask API running on ONNX Runtime for CPU-only inference.",
-      "Built a React-Konva canvas frontend for layered, non-destructive editing on top of it.",
-    ],
-    result: "Background removal and layered editing that runs entirely on CPU, no GPU or paid API.",
-    stack: ["React", "Vite", "Tailwind CSS", "React-Konva", "Python", "Flask", "ONNX Runtime", "rembg"],
   },
 ];
 
-export const experience = {
-  role: "Freelance Full-Stack Developer",
-  company: "RevoScripts",
-  companyUrl: "https://www.revoscripts.com",
-  period: "Nov 2025 - Mar 2026",
-  summary:
-    "Built and shipped two Discord bots and two FiveM scripts for RevoScripts' 200+ member game-scripting community. React and Lua on the product side, Node.js on the community-ops side.",
-  impact: [
-    { value: 300, decimals: 0, suffix: "+", label: "Tickets resolved" },
-    { value: 40, decimals: 0, suffix: "+", label: "UI Kit sales" },
-    { value: 200, decimals: 0, suffix: "+", label: "Live servers" },
-  ],
-  work: [
-    {
-      tag: "01",
-      type: "Discord Bot",
-      title: "Ticket Support Bot",
-      bullets: [
-        "Built a category-routed support desk in Discord.js with staff-side lifecycle controls: claim, escalate, close.",
-        "Resolved 300+ tickets for the community since launch.",
-      ],
-      stack: ["Node.js", "Discord.js"],
-    },
-    {
-      tag: "02",
-      type: "Discord Bot",
-      title: "Review Bot",
-      bullets: [
-        "Built a slash-command flow that posts verified product reviews straight to a public storefront channel.",
-        "Replaced manual copy-paste posting with a self-serve flow the team runs without dev involvement.",
-      ],
-      stack: ["Node.js", "Discord.js"],
-    },
-    {
-      tag: "03",
-      type: "FiveM Script",
-      title: "Revo UI Kit",
-      bullets: [
-        "Designed and built a React-based UI reskin for FiveM's NUI layer, shipped as a live storefront product.",
-        "Sold 40+ licenses since launch.",
-      ],
-      stack: ["React", "Lua"],
-    },
-    {
-      tag: "04",
-      type: "FiveM Script",
-      title: "Revo Backup",
-      bullets: [
-        "Built scheduled database backups with configurable retention limits and one-command restore points.",
-        "Runs unattended, so servers recover their own data without a developer stepping in.",
-      ],
-      stack: ["Lua"],
-    },
-  ],
-};
+export const experiences = [
+  {
+    tag: "01",
+    role: "Data Science Intern",
+    company: "The Skybrisk",
+    period: "Sep 2026 – Dec 2026",
+    type: "3-Month Internship",
+    bullets: [
+      "Successfully completed a three-month Data Science internship and received a Certificate of Completion.",
+    ],
+    stack: ["Python", "Data Science"],
+  },
+  {
+    tag: "02",
+    role: "Frontend Developer Intern",
+    company: "Vier Labs",
+    period: "Oct 2025 – Jan 2026",
+    type: "Agency",
+    bullets: [
+      "Developed front-end components for a live client project at Vier Labs, an agency.",
+      "Built and implemented UI components using the MERN stack (MongoDB, Express.js, React.js, Node.js).",
+      "Integrated Firebase and Firestore for real-time database functionality and data management within the application.",
+    ],
+    stack: ["React.js", "MERN Stack", "Firebase", "Firestore"],
+  },
+  {
+    tag: "03",
+    role: "Web Development Intern",
+    company: "Codveda Technologies",
+    period: "Aug 2025 – Sep 2025",
+    type: "Internship",
+    bullets: [
+      "Worked on developing and maintaining front-end and back-end components for web-based projects.",
+      "Enhanced skills in HTML, CSS, JavaScript, and Python while contributing to live project modules.",
+    ],
+    stack: ["HTML5", "CSS3", "JavaScript", "Python"],
+  },
+];
 
 export const skillGroups = [
   {
-    label: "AI & LLM engineering",
-    items: ["LLM fine-tuning (QLoRA, LoRA)", "RAG", "LangChain", "Hugging Face Transformers", "Prompt engineering", "NLP"],
-  },
-  {
-    label: "Machine learning",
-    items: ["Scikit-Learn", "PyTorch", "Supervised learning", "Classification", "Clustering (K-Means)", "KNN", "Feature engineering", "SHAP", "Pandas", "NumPy"],
-  },
-  {
-    label: "Backend & MLOps",
-    items: ["FastAPI", "Flask", "REST APIs", "Celery", "Redis", "Docker", "CI/CD", "RunPod (GPU training)", "Render", "Vercel", "Git / GitHub"],
-  },
-  {
-    label: "Databases",
-    items: ["PostgreSQL", "MySQL", "Supabase", "ChromaDB (vector store)"],
+    label: "Languages",
+    items: ["JavaScript", "TypeScript", "Python", "HTML5", "CSS3", "SQL", "C", "C++", "Java"],
   },
   {
     label: "Frontend",
-    items: ["React.js", "Node.js", "Express.js", "Tailwind CSS", "Vite"],
+    items: ["React.js", "Next.js", "Tailwind CSS", "Responsive Web Design", "Progressive Web Apps (PWA)"],
   },
   {
-    label: "Languages",
-    items: ["Python", "JavaScript", "SQL"],
+    label: "Backend",
+    items: ["Node.js", "Express.js", "Flask", "REST APIs", "Socket.io", "JWT", "Google OAuth 2.0"],
+  },
+  {
+    label: "Databases & Services",
+    items: ["MongoDB", "PostgreSQL", "Firebase", "Firestore", "Supabase"],
+  },
+  {
+    label: "Tools & Deployment",
+    items: ["Git", "GitHub", "Postman", "Playwright", "VS Code", "Vercel", "Render", "Netlify"],
+  },
+  {
+    label: "AI & Core Skills",
+    items: [
+      "Gemini API",
+      "AI Coding Assistants",
+      "AI-Assisted Debugging",
+      "Code Generation",
+      "Documentation",
+      "Problem Solving",
+      "Business Logic",
+      "Requirement Understanding",
+      "Debugging",
+      "Rapid Learning",
+    ],
   },
 ];
 
 export const education = [
   {
-    period: "2022-2026",
-    title: "BS Computer Science",
-    org: "University of Central Punjab (UCP), Lahore",
-    detail: "CGPA 3.77 / 4.00",
+    period: "2023 – 2027",
+    title: "B.Tech in Computer Technology",
+    org: "Ahinsa Institute of Technology · Dondaicha, Maharashtra",
+    detail: "Undergraduate Degree",
   },
   {
-    period: "2021-2022",
-    title: "FSc Pre-Engineering",
-    org: "Punjab Group of Colleges, Lahore",
-    detail: "993 / 1100.",
+    period: "2023",
+    title: "HSC (12th)",
+    org: "Maharashtra State Board · Maharashtra, India",
+    detail: "72.00%",
   },
   {
-    period: "2019-2020",
-    title: "Matriculation",
-    org: "",
-    detail: "Grade A+ (1030 / 1100).",
+    period: "2021",
+    title: "SSC (10th)",
+    org: "Maharashtra State Board · Maharashtra, India",
+    detail: "70.40%",
+  },
+];
+
+export const publications = [
+  {
+    title: "Digital Minds, Troubled Hearts: A Survey on Technology and Mental Health Among Young Adults",
+    journal: "Journal of Academic Trends & Innovative Research (JATIR), Vol. 2, Issue 6",
+    date: "Jun 2026",
+    url: "https://jatir.org/article.php?paperid=140305",
+    bullets: [
+      "Co-authored a peer-reviewed paper on how smartphone, social media, and AI use affect young adults' well-being in India.",
+      "Published in JATIR with Fakir Mohammad Kasim Salim Shah, Shaikh Ammar Shaikh Vajid, and Prof. Kalpesh Marathe; awarded a Certificate of Research Publication.",
+    ],
+  },
+];
+
+export const certifications = [
+  {
+    title: "Full Stack Python Training",
+    issuer: "ITVIEW Inspired Learning",
+    period: "02/26 – 08/26",
+  },
+  {
+    title: "Machine Learning Course",
+    issuer: "Scholiverse Educare Private Limited",
+    period: "2025",
+    badge: "Grade A",
+  },
+  {
+    title: "Web Development Course",
+    issuer: "Internshala Trainings, Scholiverse Educare Pvt. Ltd.",
+    period: "2025",
   },
 ];

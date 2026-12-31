@@ -1,10 +1,13 @@
 import { useEffect, useState } from "react";
 import { motion } from "framer-motion";
 
+import { focusAreas, projects, experiences } from "../data/content";
+
 const LINES = [
   "loading profile.json",
-  "compiling focus_areas[4]",
-  "indexing projects[6]",
+  `compiling focus_areas[${focusAreas.length}]`,
+  `indexing projects[${projects.length}]`,
+  `syncing experience[${experiences.length}]`,
   "ready",
 ];
 

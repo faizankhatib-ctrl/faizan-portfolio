@@ -1,38 +1,23 @@
-import { experience } from "../data/content";
+import { experiences } from "../data/content";
 import SectionHeading from "./SectionHeading";
 import Reveal from "./Reveal";
-import Stats from "./Stats";
 
 export default function Experience() {
   return (
     <section id="experience" className="border-b border-line px-6 py-20 md:px-16 md:py-28">
-      <SectionHeading num="02" title="Experience" note={experience.period} />
+      <SectionHeading
+        num="02"
+        title="Experience"
+        note={`${experiences.length} internships · Aug 2025 – Dec 2026`}
+      />
 
-      <Reveal>
-        <h3 className="font-display text-xl font-semibold tracking-tight text-ink md:text-2xl">
-          {experience.role}
-          <span className="text-ink-muted"> at </span>
-          <a
-            href={experience.companyUrl}
-            target="_blank"
-            rel="noreferrer"
-            className="text-accent underline decoration-accent/40 underline-offset-4 transition-colors hover:decoration-accent"
-          >
-            {experience.company}
-          </a>
-        </h3>
-        <p className="mt-3 max-w-2xl text-base leading-relaxed text-ink-soft">
-          {experience.summary}
-        </p>
-      </Reveal>
-
-      <div className="mt-8 border-t border-line md:mt-10">
-        {experience.work.map((item, i) => (
+      <div className="border-t border-line">
+        {experiences.map((item, i) => (
           <Reveal
             key={item.tag}
-            delay={100 + i * 100}
+            delay={80 + i * 90}
             as="div"
-            className="group relative grid grid-cols-1 gap-x-6 gap-y-2 border-b border-line py-4 md:grid-cols-[2.5rem_1fr_auto] md:items-baseline md:py-5"
+            className="group relative grid grid-cols-1 gap-x-6 gap-y-3 border-b border-line py-6 md:grid-cols-[2.5rem_1fr_auto] md:items-baseline md:py-7"
           >
             <span
               aria-hidden="true"
@@ -43,14 +28,19 @@ export default function Experience() {
             <div className="min-w-0">
               <div className="flex flex-wrap items-baseline gap-x-2.5 gap-y-1">
                 <span className="font-mono text-sm text-ink-muted md:hidden">{item.tag}</span>
-                <h4 className="font-display text-lg font-semibold tracking-tight text-ink transition-colors duration-200 group-hover:text-accent md:text-xl">
-                  {item.title}
-                </h4>
+                <h3 className="font-display text-lg font-semibold tracking-tight text-ink transition-colors duration-200 group-hover:text-accent md:text-xl">
+                  {item.role}
+                </h3>
+                <span className="text-ink-muted">at</span>
+                <span className="font-display text-base font-semibold text-accent md:text-lg">
+                  {item.company}
+                </span>
                 <span className="font-mono text-[11px] uppercase tracking-wider text-ink-soft">
-                  {item.type}
+                  · {item.period}
                 </span>
               </div>
-              <ul className="mt-1 flex max-w-xl flex-col gap-0.5 text-sm leading-snug text-ink-soft md:text-base">
+
+              <ul className="mt-2.5 flex max-w-2xl flex-col gap-1 text-sm leading-relaxed text-ink-soft md:text-base">
                 {item.bullets.map((bullet) => (
                   <li key={bullet} className="flex gap-2">
                     <span className="text-ink-muted" aria-hidden="true">—</span>
@@ -73,10 +63,6 @@ export default function Experience() {
           </Reveal>
         ))}
       </div>
-
-      <Reveal delay={500} as="div" className="mt-8 md:mt-10">
-        <Stats stats={experience.impact} className="grid grid-cols-3 gap-4 md:gap-8" />
-      </Reveal>
     </section>
   );
 }

@@ -1,12 +1,6 @@
 import { useEffect, useRef } from "react";
 import { animate, motion, useInView, useMotionValue, useTransform } from "framer-motion";
-
-const HERO_STATS = [
-  { value: 3.77, decimals: 2, suffix: "", label: "CGPA / 4.00" },
-  { value: 6, decimals: 0, suffix: "", label: "Shipped projects" },
-  { value: 96, decimals: 0, suffix: "%", label: "Best model accuracy" },
-  { value: 6, decimals: 0, suffix: "", label: "Skill domains" },
-];
+import { heroStats } from "../data/content";
 
 function Stat({ value, decimals, suffix, label }) {
   const ref = useRef(null);
@@ -34,7 +28,7 @@ function Stat({ value, decimals, suffix, label }) {
   );
 }
 
-export default function Stats({ stats = HERO_STATS, className = "grid grid-cols-2 gap-8 md:grid-cols-4" }) {
+export default function Stats({ stats = heroStats, className = "grid grid-cols-2 gap-8 md:grid-cols-4" }) {
   return (
     <div className={className}>
       {stats.map((stat) => (

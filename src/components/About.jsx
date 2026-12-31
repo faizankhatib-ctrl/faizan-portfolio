@@ -1,6 +1,6 @@
 import { useState } from "react";
 import { AnimatePresence, motion } from "framer-motion";
-import { focusAreas } from "../data/content";
+import { focusAreas, profile } from "../data/content";
 import SectionHeading from "./SectionHeading";
 import Reveal from "./Reveal";
 
@@ -10,13 +10,11 @@ export default function About() {
 
   return (
     <section id="about" className="border-b border-line px-6 py-20 md:px-16 md:py-28">
-      <SectionHeading num="03" title="About" note="4 focus areas" />
+      <SectionHeading num="03" title="About" note={`${focusAreas.length} focus areas`} />
 
       <Reveal>
         <p className="max-w-2xl text-xl leading-relaxed text-ink md:text-2xl">
-          I'm a computer science graduate who builds end-to-end AI products:
-          fine-tuning LLMs, wiring up RAG pipelines, and shipping the backend
-          and frontend around them.
+          {profile.aboutLead}
         </p>
       </Reveal>
 

@@ -113,7 +113,11 @@ export default function ProjectModal({ project, onClose, onPrev, onNext }) {
                 />
               )
             ) : (
-              <FallbackCover tag={project.tag} variant={project.coverVariant} />
+              <FallbackCover
+                tag={project.tag}
+                variant={project.coverVariant}
+                badge={project.liveUrl ? "Live Demo" : "Case Study"}
+              />
             )}
 
             {media.length > 1 ? (
@@ -175,7 +179,19 @@ export default function ProjectModal({ project, onClose, onPrev, onNext }) {
           ) : null}
 
           <div className="p-6 md:p-8">
-            <span className="font-mono text-xs text-accent">{project.tag}</span>
+            <div className="flex flex-wrap items-center justify-between gap-3">
+              <span className="font-mono text-xs text-accent">{project.tag}</span>
+              {project.liveUrl ? (
+                <a
+                  href={project.liveUrl}
+                  target="_blank"
+                  rel="noreferrer"
+                  className="inline-flex items-center gap-1.5 rounded-full border border-accent/40 bg-accent-soft px-3 py-1 font-mono text-xs text-accent-ink transition-colors hover:bg-accent hover:text-paper"
+                >
+                  Live Demo ↗
+                </a>
+              ) : null}
+            </div>
             <h3
               id="project-modal-title"
               className="mt-2 font-display text-2xl font-semibold tracking-tight text-ink md:text-3xl"

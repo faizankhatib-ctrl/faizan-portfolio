@@ -1,14 +1,18 @@
 const KEYWORDS = [
-  "LLM FINE-TUNING",
-  "RAG",
-  "FASTAPI",
-  "REACT",
-  "SCIKIT-LEARN",
-  "LANGCHAIN",
+  "PYTHON",
+  "REACT.JS",
+  "NEXT.JS",
+  "FLASK",
+  "TYPESCRIPT",
+  "NODE.JS",
+  "MONGODB",
   "POSTGRESQL",
-  "DOCKER",
-  "PYTORCH",
-  "TAILWIND",
+  "SUPABASE",
+  "FIREBASE",
+  "SOCKET.IO",
+  "TAILWIND CSS",
+  "PLAYWRIGHT",
+  "GEMINI API",
 ];
 
 export default function TickerStrip() {

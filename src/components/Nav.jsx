@@ -24,7 +24,7 @@ export default function Nav() {
         aria-label="Home"
         className="font-display text-2xl font-bold tracking-tight text-ink transition-opacity hover:opacity-70 md:px-8 md:text-6xl"
       >
-        AI<span className="text-accent">.</span>
+        {profile.monogram}<span className="text-accent">.</span>
       </a>
 
       <ul className="hidden md:flex md:flex-col md:gap-1 md:px-4">
@@ -63,7 +63,7 @@ export default function Nav() {
       <div className="hidden font-mono text-sm leading-relaxed md:block md:px-8">
         <p className="flex items-center gap-1.5 text-ink-soft">
           <MapPinIcon />
-          Lahore, PK
+          {profile.shortLocation}
         </p>
         <p className="mt-3 flex items-center gap-2 text-ink-soft">
           <span className="relative flex h-2 w-2 flex-none">

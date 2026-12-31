@@ -80,7 +80,11 @@ export default function ProjectCard({ project, index, onOpen }) {
             className="h-full w-full object-cover object-top transition-transform duration-500 ease-out group-hover:scale-[1.04]"
           />
         ) : (
-          <FallbackCover tag={project.tag} variant={project.coverVariant} />
+          <FallbackCover
+            tag={project.tag}
+            variant={project.coverVariant}
+            badge={project.liveUrl ? "Live Demo" : "Case Study"}
+          />
         )}
 
         {project.video ? (
