@@ -101,7 +101,9 @@ export const projects = [
     year: "Next.js · Flask",
     title: "Hairdrama Tech",
     subtitle: "Task Management Web Application",
+    video: "/video/hairdrama-demo.mp4",
     coverVariant: "workflow",
+    liveUrl: "https://hairdrama-tech.vercel.app",
     problem:
       "Coordinating team task assignment, filtering, and role-based permissions requires a typed frontend backed by a tested relational API and reliable notifications.",
     approach: [
