@@ -73,6 +73,7 @@ export const projects = [
     year: "MERN · AI",
     title: "TaskFlow",
     subtitle: "Smart Task Management System",
+    video: "/video/taskflow-demo.mp4",
     coverVariant: "kanban",
     liveUrl: "https://smart-task-management-system-omega.vercel.app/",
     problem:

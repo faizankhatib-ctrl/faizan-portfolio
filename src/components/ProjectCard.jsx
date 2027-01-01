@@ -88,8 +88,9 @@ export default function ProjectCard({ project, index, onOpen }) {
         )}
 
         {project.video ? (
-          <span className="absolute bottom-3 left-3 flex h-8 w-8 items-center justify-center rounded-full border border-line bg-paper/90 text-ink backdrop-blur">
+          <span className="absolute bottom-3 left-3 flex items-center gap-1.5 rounded-full border border-line bg-paper/90 px-2.5 py-1 font-mono text-[10px] uppercase tracking-wider text-ink backdrop-blur">
             <PlayIcon />
+            <span>Demo</span>
           </span>
         ) : null}
 
@@ -102,16 +103,16 @@ export default function ProjectCard({ project, index, onOpen }) {
         </span>
       </div>
 
-      <div className="flex items-center justify-between gap-4 p-5">
+      <div className="flex items-start justify-between gap-3 p-5">
         <div className="min-w-0">
-          <h3 className="truncate font-display text-xl font-semibold tracking-tight text-ink md:text-2xl">
+          <h3 className="font-display text-xl font-semibold tracking-tight text-ink">
             {project.title}
           </h3>
           <p className="mt-0.5 truncate font-mono text-xs uppercase tracking-wider text-ink-soft">
             {project.subtitle}
           </p>
         </div>
-        <span className="flex-none font-mono text-xs text-ink-soft">{project.year}</span>
+        <span className="mt-1 flex-none font-mono text-xs text-ink-soft">{project.year}</span>
       </div>
     </Reveal>
   );

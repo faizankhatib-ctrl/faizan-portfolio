@@ -99,10 +99,11 @@ export default function ProjectModal({ project, onClose, onPrev, onNext }) {
                   key={media[activeIndex].src}
                   src={media[activeIndex].src}
                   autoPlay
+                  controls
                   muted
                   loop
                   playsInline
-                  className="h-full w-full object-cover"
+                  className="h-full w-full bg-ink object-contain"
                 />
               ) : (
                 <img
